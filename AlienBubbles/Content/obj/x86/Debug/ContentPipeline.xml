@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Pipeline="Microsoft.Xna.Framework.Content.Pipeline">
+  <Asset Type="Pipeline:BuildItemCollection">
+    <Item>
+      <Source>Fonts\ScoreFont.spritefont</Source>
+      <Name>Fonts\ScoreFont</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Fonts\ScoreFont.xnb</Output>
+      <Time>2010-06-27T11:09:43.3766007-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\bubblealiensmall.png</Source>
+      <Name>Gfx\bubblealiensmall</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\bubblealiensmall.xnb</Output>
+      <Time>2010-06-21T19:12:00.3198835-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\bubbleshipsmall.png</Source>
+      <Name>Gfx\bubbleshipsmall</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\bubbleshipsmall.xnb</Output>
+      <Time>2010-06-21T19:12:07.8586373-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\alienblast.png</Source>
+      <Name>Gfx\alienblast</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\alienblast.xnb</Output>
+      <Time>2010-06-21T19:12:31.0459558-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\explosion.png</Source>
+      <Name>Gfx\explosion</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\explosion.xnb</Output>
+      <Time>2010-06-21T19:12:41.8670378-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\shiprocketsmall.png</Source>
+      <Name>Gfx\shiprocketsmall</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\shiprocketsmall.xnb</Output>
+      <Time>2010-06-21T19:13:03.3481857-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\stars-sky-lg.jpg</Source>
+      <Name>Gfx\stars-sky-lg</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\stars-sky-lg.xnb</Output>
+      <Time>2010-06-21T19:13:10.7639272-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\starfield.bmp</Source>
+      <Name>Gfx\starfield</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\starfield.xnb</Output>
+      <Time>2010-06-24T20:05:45.6829088-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Sounds\Arcade Explo A.wav</Source>
+      <Name>Sounds\Arcade Explo A</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Sounds\Arcade Explo A.xnb</Output>
+      <Time>2010-06-21T19:59:06.9565189-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Sounds\explosion-01.wav</Source>
+      <Name>Sounds\explosion-01</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Sounds\explosion-01.xnb</Output>
+      <Time>2010-06-21T20:00:04.0892316-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Sounds\explosion-02.wav</Source>
+      <Name>Sounds\explosion-02</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Sounds\explosion-02.xnb</Output>
+      <Time>2010-06-21T20:00:15.3073533-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Sounds\explosion-03.wav</Source>
+      <Name>Sounds\explosion-03</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Sounds\explosion-03.xnb</Output>
+      <Time>2010-06-21T20:00:20.1718397-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Sounds\explosion-04.wav</Source>
+      <Name>Sounds\explosion-04</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Sounds\explosion-04.xnb</Output>
+      <Time>2010-06-21T20:00:25.3163541-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Fonts\LevelFont.spritefont</Source>
+      <Name>Fonts\LevelFont</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Fonts\LevelFont.xnb</Output>
+      <Time>2010-06-27T11:35:16.2170879-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\shields.png</Source>
+      <Name>Gfx\shields</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\shields.xnb</Output>
+      <Time>2010-06-27T15:34:55.2225538-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\shields_bg.png</Source>
+      <Name>Gfx\shields_bg</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\shields_bg.xnb</Output>
+      <Time>2010-06-27T15:37:26.1955538-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\smoke.png</Source>
+      <Name>Gfx\smoke</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\smoke.xnb</Output>
+      <Time>2010-06-27T16:10:24.9165538-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\machine_gun_powerup.png</Source>
+      <Name>Gfx\machine_gun_powerup</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\machine_gun_powerup.xnb</Output>
+      <Time>2010-06-27T16:44:40.7785538-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\bubbleshipblue.png</Source>
+      <Name>Gfx\bubbleshipblue</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\bubbleshipblue.xnb</Output>
+      <Time>2010-07-03T13:50:22.8147033-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\introscreen.png</Source>
+      <Name>Gfx\introscreen</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\introscreen.xnb</Output>
+      <Time>2010-07-04T12:36:30.0772016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\1player.png</Source>
+      <Name>Gfx\1player</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\1player.xnb</Output>
+      <Time>2010-07-04T12:46:03.4932016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\1player_sel.png</Source>
+      <Name>Gfx\1player_sel</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\1player_sel.xnb</Output>
+      <Time>2010-07-04T12:48:24.5842016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\2player.png</Source>
+      <Name>Gfx\2player</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\2player.xnb</Output>
+      <Time>2010-07-04T12:46:46.6422016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\2player_sel.png</Source>
+      <Name>Gfx\2player_sel</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\2player_sel.xnb</Output>
+      <Time>2010-07-04T12:49:02.1002016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\3player.png</Source>
+      <Name>Gfx\3player</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\3player.xnb</Output>
+      <Time>2010-07-04T12:47:15.9032016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\3player_sel.png</Source>
+      <Name>Gfx\3player_sel</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\3player_sel.xnb</Output>
+      <Time>2010-07-04T13:19:26.8612016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\quit.png</Source>
+      <Name>Gfx\quit</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\quit.xnb</Output>
+      <Time>2010-07-04T12:47:36.8992016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\quit_sel.png</Source>
+      <Name>Gfx\quit_sel</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\quit_sel.xnb</Output>
+      <Time>2010-07-04T12:50:01.6532016-05:00</Time>
+    </Item>
+    <Item>
+      <Source>Gfx\bubbleshipgreen.png</Source>
+      <Name>Gfx\bubbleshipgreen</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\Gfx\bubbleshipgreen.xnb</Output>
+      <Time>2010-07-10T17:05:06.3878158-05:00</Time>
+    </Item>
+    <BuildSuccessful>true</BuildSuccessful>
+    <Settings>
+      <TargetPlatform>Windows</TargetPlatform>
+      <BuildConfiguration>Debug</BuildConfiguration>
+      <CompressContent>false</CompressContent>
+      <RootDirectory>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\Content\</RootDirectory>
+      <LoggerRootDirectory>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\</LoggerRootDirectory>
+      <IntermediateDirectory>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\Content\obj\x86\Debug\</IntermediateDirectory>
+      <OutputDirectory>C:\FILES\Visual Studio Projects\AlienBubbles\AlienBubbles\bin\x86\Debug\Content\</OutputDirectory>
+    </Settings>
+    <Assemblies>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.XImporter.dll</Key>
+        <Value>2009-05-28T00:16:14-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.VideoImporters.dll</Key>
+        <Value>2009-05-28T00:16:06-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.TextureImporter.dll</Key>
+        <Value>2009-05-28T00:16:16-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.FBXImporter.dll</Key>
+        <Value>2009-05-28T00:16:26-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.EffectImporter.dll</Key>
+        <Value>2009-05-28T00:16:12-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v3.1\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.AudioImporters.dll</Key>
+        <Value>2009-05-28T00:16:06-05:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Windows\assembly\GAC_32\Microsoft.Xna.Framework.Content.Pipeline\3.1.0.0__6d5c3888ef60e27d\Microsoft.Xna.Framework.Content.Pipeline.dll</Key>
+        <Value>2010-06-21T18:56:42.8701477-05:00</Value>
+      </Assembly>
+    </Assemblies>
+  </Asset>
+</XnaContent>
