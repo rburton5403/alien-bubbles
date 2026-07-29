@@ -1,0 +1,15 @@
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\ikpFlac.dll
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\ikpMP3.dll
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\BubblesGame.exe
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\BubblesGame.pdb
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\irrKlang.NET2.0.dll
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.BubblesWindow.resources
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.Images.resources
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.Properties.Resources.resources
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.Sounds.resources
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.csproj.GenerateResource.Cache
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.exe
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\obj\x86\Debug\BubblesGame.pdb
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\irrKlang.dll
+C:\FILES\Visual Studio Projects\BubblesGame\BubblesGame\bin\x86\Debug\BubblesGame.exe.config
